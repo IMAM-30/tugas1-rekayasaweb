@@ -1,0 +1,25 @@
+{
+  "name": "quran-hafiz-api",
+  "version": "1.0.0",
+  "description": "REST API Sistem Manajemen Hafalan Quran & Tracking Murajaah",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["quran", "hafalan", "rest-api", "express"],
+  "author": "Imam Hudzaifah",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
